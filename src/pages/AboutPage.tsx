@@ -13,7 +13,7 @@ const AboutPage = () => {
     const experience = getExperience();
 
     const skillCategories = {
-        'Languages': { skills: ['Java 17', 'Python', 'TypeScript', 'SQL'], color: 'blue' },
+        'Languages': { skills: ['Java 25', 'Python', 'TypeScript', 'SQL'], color: 'blue' },
         'Java Ecosystem': { skills: ['Spring Boot 3', 'Spring Security', 'Spring Data JPA', 'Spring Cloud', 'Hibernate', 'Maven'], color: 'green' },
         'Messaging & Cache': { skills: ['Apache Kafka', 'Redis', 'Celery'], color: 'yellow' },
         'Cloud & DevOps': { skills: ['AWS (EC2, S3, IAM, Cost Explorer)', 'Docker', 'Docker Compose', 'CI/CD', 'Git'], color: 'red' },

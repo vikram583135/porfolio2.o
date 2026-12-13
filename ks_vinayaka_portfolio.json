@@ -8,7 +8,7 @@
     "github": "https://github.com/vikram583135",
     "linkedin": "https://www.linkedin.com/in/k-s-vinayaka-8793a7225/"
   },
-  "summary": "AWS Certified Java Developer with hands-on experience building production-grade Spring Boot microservices. Architected CloudSentry — an AI-powered DevOps observability platform with Kafka streaming, Redis caching, and role-based dashboards. Strong in Java 17, Spring Security, JPA/Hibernate, REST APIs, and event-driven architecture. Founded a consultancy delivering 6 client projects with 100% satisfaction.",
+  "summary": "AWS Certified Java Developer with hands-on experience building production-grade Spring Boot microservices. Architected CloudSentry — an AI-powered DevOps observability platform with Kafka streaming, Redis caching, and role-based dashboards. Strong in Java 25, Spring Security, JPA/Hibernate, REST APIs, and event-driven architecture. Founded a consultancy delivering 6 client projects with 100% satisfaction.",
   "experience": [
     {
       "role": "Founder",
@@ -58,7 +58,7 @@
     }
   ],
   "skills": [
-    "Java 17",
+    "Java 25",
     "Python",
     "TypeScript",
     "SQL",
@@ -139,7 +139,7 @@
         "Used Spring Data JPA, Redis caching, and Kafka consumers with Docker Compose for infrastructure"
       ],
       "tech_stack": [
-        "Java 17",
+        "Java 25",
         "Spring Boot 3.2",
         "Spring Security",
         "PostgreSQL",

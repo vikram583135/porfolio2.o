@@ -60,7 +60,7 @@ const ResumePage = () => {
     };
 
     const skillCategories = [
-        { name: 'Languages', items: ['Java 17', 'Python', 'TypeScript', 'SQL'], color: 'blue' },
+        { name: 'Languages', items: ['Java 25', 'Python', 'TypeScript', 'SQL'], color: 'blue' },
         { name: 'Java Ecosystem', items: ['Spring Boot 3', 'Spring Security', 'Spring Data JPA', 'Spring Cloud', 'Hibernate', 'Maven'], color: 'green' },
         { name: 'Messaging & Cache', items: ['Apache Kafka', 'Redis', 'Celery'], color: 'yellow' },
         { name: 'Cloud & DevOps', items: ['AWS (EC2, S3, IAM, Cost Explorer)', 'Docker', 'Docker Compose', 'CI/CD', 'Git', 'Vercel', 'Cloudinary'], color: 'red' },
@@ -123,7 +123,7 @@ const ResumePage = () => {
                             </div>
                             <div>
                                 <p className="text-xs text-text-secondary font-medium">Primary Stack</p>
-                                <p className="text-sm font-bold text-text-primary">Java 17 • Spring 3</p>
+                                <p className="text-sm font-bold text-text-primary">Java 25 • Spring 3</p>
                             </div>
                         </div>
                     </div>

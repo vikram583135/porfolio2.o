@@ -15,7 +15,7 @@ const ProjectsPage = () => {
 
     const getTechColor = (tech: string): string => {
         const colors: Record<string, string> = {
-            'Java 17': 'tag-red',
+            'Java 25': 'tag-red',
             'Spring Boot 3.2': 'tag-green',
             'Spring Boot 3.3': 'tag-green',
             'Spring Boot': 'tag-green',
@@ -93,7 +93,7 @@ const ProjectsPage = () => {
                         All Projects
                     </button>
                     {[
-                        { name: 'Java 17', color: 'red' },
+                        { name: 'Java 25', color: 'red' },
                         { name: 'Spring Boot', color: 'green' },
                         { name: 'React', color: 'blue' },
                         { name: 'PostgreSQL', color: 'purple' },

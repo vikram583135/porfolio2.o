@@ -30,7 +30,7 @@ const STORAGE_COORDS_KEY = 'vinayaka_chatbot_coords';
 const INITIAL_MESSAGE: ChatMessage = {
   id: 'init-msg-1',
   role: 'assistant',
-  content: `Hi there! 👋 I'm **Vinayaka's AI twin**.\n\nI can walk you through my projects (**ParcelPulse**, **CloudSentry**), my **Java 17 & Spring Boot** stack, my consultancy experience at **CodeWINtage**, or help you view and download my **resume**.\n\nWhat would you like to know?`,
+  content: `Hi there! 👋 I'm **Vinayaka's AI twin**.\n\nI can walk you through my projects (**ParcelPulse**, **CloudSentry**), my **Java 25 & Spring Boot** stack, my consultancy experience at **CodeWINtage**, or help you view and download my **resume**.\n\nWhat would you like to know?`,
   timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
 };
 
@@ -46,7 +46,7 @@ const SUGGESTED_PROMPTS = [
 const ROBOT_PHRASES = [
   "Hi! I'm Vinayaka's AI twin 👋",
   "Ask me about ParcelPulse! 📦",
-  "I know Java 17 & Spring Boot ⚡",
+  "I know Java 25 & Spring Boot ⚡",
   "Check out CloudSentry! 🛡️",
   "Want to view my resume? 📄",
   "Click me to chat! 🤖",

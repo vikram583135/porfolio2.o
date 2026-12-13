@@ -78,7 +78,7 @@ Professional Background & Experience:
   - Lead Organizer & Coordinator, TECHIZEN-2K25 Hackathon (Bangalore University)
 
 Core Technical Expertise:
-- Backend: Java 17, Spring Boot 3 (3.2 & 3.3), Spring Security, Spring Data JPA, Spring Cloud, Hibernate, REST APIs, Microservices, Python, Django 5
+- Backend: Java 25, Spring Boot 3 (3.2 & 3.3), Spring Security, Spring Data JPA, Spring Cloud, Hibernate, REST APIs, Microservices, Python, Django 5
 - Messaging & Caching: Apache Kafka (event streaming), Redis (distributed caching & pub/sub), Celery, WebSockets
 - Cloud & DevOps: AWS (EC2, S3, IAM, Cost Explorer, CloudWatch), Docker, Docker Compose, CI/CD, Git, Linux
 - Databases: PostgreSQL, MySQL, SQLite
@@ -95,7 +95,7 @@ Key Projects to highlight:
 2. CloudSentry:
    - AI-powered DevOps observability & cost optimization platform (Datadog + PagerDuty + AWS Cost Explorer).
    - Real-time Kafka metric ingestion, statistical anomaly detection, AI Root Cause Analysis, AWS SDK cost tracking, multi-channel alerts (Slack, Email, Webhook), RBAC.
-   - Stack: Java 17, Spring Boot 3.2, Kafka, Redis, PostgreSQL, AWS SDK, Docker.
+   - Stack: Java 25, Spring Boot 3.2, Kafka, Redis, PostgreSQL, AWS SDK, Docker.
    - Live: https://cloudsentry.vikram583135.workers.dev/ | GitHub: https://github.com/vikram583135/CloudSentry
 3. Placement Management System:
    - Campus recruitment portal eliminating 70% manual paperwork with TPO, Student, and Company portals.
@@ -154,7 +154,7 @@ export const generateOfflineResponse = (query: string): string => {
       `• **Kafka Streaming:** High-throughput event ingestion for CPU, memory, latency, and error metrics.\n` +
       `• **Anomaly Detection & AI RCA:** Statistical + rule-based predictive insights with AI Root Cause Analysis.\n` +
       `• **AWS Cost Analyzer:** AWS SDK v2 integration for cost tracking and proactive waste reduction.\n` +
-      `• **Tech Stack:** Java 17, Spring Boot 3.2, Spring Security, Apache Kafka, Redis, PostgreSQL, Docker.\n\n` +
+      `• **Tech Stack:** Java 25, Spring Boot 3.2, Spring Security, Apache Kafka, Redis, PostgreSQL, Docker.\n\n` +
       `🔗 **[Live Platform](https://cloudsentry.vikram583135.workers.dev/)** | 💻 **[GitHub Repository](https://github.com/vikram583135/CloudSentry)**`
     );
   }
@@ -204,7 +204,7 @@ export const generateOfflineResponse = (query: string): string => {
   ) {
     return (
       `Here is my core technical stack as a **Full Stack Java Developer**: 🛠️\n\n` +
-      `• **Languages:** Java 17, Python, TypeScript, SQL\n` +
+      `• **Languages:** Java 25, Python, TypeScript, SQL\n` +
       `• **Java Ecosystem:** Spring Boot 3, Spring Security, Spring Data JPA, Spring Cloud, Hibernate, Maven\n` +
       `• **Streaming & Caching:** Apache Kafka, Redis, Celery, WebSockets\n` +
       `• **Cloud & DevOps:** AWS (EC2, S3, IAM, Cost Explorer — AWS Certified Cloud Practitioner), Docker, Docker Compose, CI/CD, Git\n` +
@@ -304,7 +304,7 @@ export const generateOfflineResponse = (query: string): string => {
   ) {
     return (
       `Hi there! I'm **K S Vinayaka** (Vikram) — an **AWS Certified Java Developer** and Full Stack Engineer based in Bengaluru. 🚀\n\n` +
-      `I specialize in building production-grade distributed systems with **Java 17, Spring Boot 3, Apache Kafka, and AWS**. ` +
+      `I specialize in building production-grade distributed systems with **Java 25, Spring Boot 3, Apache Kafka, and AWS**. ` +
       `I founded **CodeWINtage Software Consultancy** where I delivered 6 client projects end-to-end, and recently built **ParcelPulse** and **CloudSentry**.\n\n` +
       `What would you like to explore today? My **projects**, **skills**, or **resume**?`
     );
@@ -314,7 +314,7 @@ export const generateOfflineResponse = (query: string): string => {
   if (q.includes('why hire') || q.includes('why should we') || q.includes('strength')) {
     return (
       `Here is what I bring to an engineering team: 🌟\n\n` +
-      `1. **Production-Grade Backend Architecture:** Deep hands-on mastery of Java 17, Spring Boot 3, Spring Security, Kafka streaming, Redis caching, and PostgreSQL.\n` +
+      `1. **Production-Grade Backend Architecture:** Deep hands-on mastery of Java 25, Spring Boot 3, Spring Security, Kafka streaming, Redis caching, and PostgreSQL.\n` +
       `2. **Proven Delivery Ownership:** As founder of CodeWINtage, I know how to take ideas from zero to production deployment with high quality and zero hand-holding.\n` +
       `3. **AWS Cloud Certified:** Certified Cloud Practitioner (CLF-C02) experienced with EC2, S3, Docker containers, and CI/CD pipelines.\n` +
       `4. **Strong Problem-Solving:** Competitive programming podium finisher and proactive builder.\n\n` +
@@ -344,7 +344,7 @@ export const generateOfflineResponse = (query: string): string => {
 
   // 13. Default intelligent contextual fallback
   return (
-    `Thanks for asking! As **K S Vinayaka**, I specialize in **Java 17, Spring Boot microservices, Apache Kafka, and AWS cloud architecture**. 💻\n\n` +
+    `Thanks for asking! As **K S Vinayaka**, I specialize in **Java 25, Spring Boot microservices, Apache Kafka, and AWS cloud architecture**. 💻\n\n` +
     `I've built systems like **[ParcelPulse](https://parcel-pulse-phi.vercel.app/)** (ad-tech on delivery packages) and **[CloudSentry](https://cloudsentry.vikram583135.workers.dev/)** (DevOps observability & cost optimization), and founded **CodeWINtage Software Consultancy**.\n\n` +
     `Here are quick areas we can explore:\n` +
     `• 📦 Ask about **ParcelPulse** or **CloudSentry**\n` +
